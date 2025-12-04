@@ -1,6 +1,6 @@
 # Aplicación Full-Stack de Pokémon
 
-Una aplicación web full-stack completa para gestionar Pokémon, construida con Node.js, Express, Prisma, React y System.css.
+Una aplicación web full-stack completa para gestionar Pokémon, construida con Node.js, Express, Prisma, React y [NES.css](https://nostalgic-css.github.io/NES.css/).
 
 ## Cómo Ejecutar
 
@@ -18,7 +18,7 @@ Una aplicación web full-stack completa para gestionar Pokémon, construida con 
 ## Requisitos Previos
 
 - Node.js (v18+)
-- Docker y Docker Compose
+- [Docker](https://www.docker.com/get-started/) y [Docker Compose](https://docs.docker.com/compose/)
 
 ## Instalación
 
