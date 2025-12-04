@@ -1,0 +1,11 @@
+/* 
+  Global styles
+*/
+body {
+  font-family: "Press Start 2P", cursive;
+  background-color: #212529; /* Dark background recommended for NES.css */
+  color: #fff;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+}

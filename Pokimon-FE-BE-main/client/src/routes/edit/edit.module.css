@@ -1,0 +1,30 @@
+.backLink {
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.error {
+  margin-bottom: 1rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.statsRow {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.statsField {
+  flex: 1;
+}
+
+.submitContainer {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}

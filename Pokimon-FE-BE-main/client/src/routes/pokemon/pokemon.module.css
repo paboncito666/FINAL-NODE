@@ -1,0 +1,32 @@
+.backLink {
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.detailContainer {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.imageContainer {
+  background-color: #fff;
+  padding: 1rem;
+}
+
+.image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.statsContainer {
+  flex: 1;
+  min-width: 300px;
+}
+
+.table {
+  width: 100%;
+}

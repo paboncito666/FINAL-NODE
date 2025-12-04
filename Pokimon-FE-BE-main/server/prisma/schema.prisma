@@ -1,0 +1,19 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Pokemon {
+  id       Int    @id @default(autoincrement())
+  name     String
+  type     String
+  hp       Int
+  attack   Int
+  defense  Int
+  speed    Int
+  imageUrl String
+}
